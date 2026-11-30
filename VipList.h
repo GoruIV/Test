@@ -1566,7 +1566,6 @@ bfeaa28da5d93678be197eb995a9b2e7 //rakuna4380
 223e56ffc79735929bf937200565de67 //h3ogreat
 3c6f0a7481b7309aa2b4cb984b902000 //_antiguomonarca_
 7c3c499d9a6730a1ae8925e008d5e4d4 //zarckousse
-4069e58cf2e43c73b6715d5d94d3a761 //stormmm7849
 af4267d948ec3439992cd7e45dcbc06d //sarah2299
 95e5d6f12a173b51a5e9c4e8420be2ee //poseidon4969
 3307be7fcea932f88d13a59e0def962c //phantomcliff
@@ -2118,7 +2117,6 @@ bfe097b9ad9a3b9d84104b94017bbcdc //griniks
 3eaa1a72b6f9365396dc5f8b2edbafcd //.perkypotter
 fe94f60425ba38af9cad2bd9f59dc83c //naaythiiryuththkhcchulklaang
 641a1b119f3a390db32c46f1a45ba968 //360gamerrgh
-e389e61bd63b35b18e2723f7b53e29e8 //stormmm7849
 3c7262e3c59635998ef820285162de6f //mikikou3863
 29bc188762803bfca1e91a526d34ef36 //xzombo
 b9c2a710c0f4384f80c987e813c2afcb //dragonlord_0101
